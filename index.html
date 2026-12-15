@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>보이지 않는 정원사 — 2026–2046 Future Self Sanctuary Masterplan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="top-nav">
+    <div class="nav-inner">
+      <a href="#hero" class="brand">
+        <span class="brand-dot"></span>
+        <span>보이지 않는 정원사</span>
+      </a>
+      <div class="nav-links">
+        <a href="#timeline">20년 타임라인</a>
+        <a href="#forest">고양이 안전 숲 정원</a>
+        <a href="#land">입지 &amp; 농막</a>
+        <a href="#simulator">자립 시뮬레이터</a>
+        <a href="#workbook">워크북 &amp; 편지</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="hero">
+      <div class="container">
+        <p class="eyebrow">FUTURE SELF MASTERPLAN · 2026 — 2046</p>
+        <h1 class="hero-title">선물을 남기는<br />보이지 않는 정원사</h1>
+        <p class="hero-subtitle">The Invisible Gardener — 생명의 생추어리와 카피레프트 창작의 20년 지도</p>
+
+        <blockquote class="manifesto">
+          “나는 세상의 소음에서 벗어난 나만의 생추어리를 소유하고 가꾸며, 식물과 동물들이 위협 없이 살아가는 생명의 피난처를 만든다.
+          나는 돈과 생계의 걱정에서 완전히 자유로운 경제적 자립 기반을 구축해, 나와 가족의 삶을 온전히 지킨다.
+          그 자유 위에서 나의 창작물(그림·글·오픈소스 작업)은 수익화에 얽매이지 않고 100% 카피레프트로 세상에 자유롭게 나눈다.
+          나의 얼굴과 이름은 아무도 모르지만, 내가 고요 속에서 빚어낸 작업물들은 국경을 넘어 널리 사랑받고,
+          내가 가꾼 생추어리는 영구히 보호되는 생명의 공유지(커먼즈)로 남는다.”
+        </blockquote>
+
+        <div class="decoupling-grid">
+          <div class="decouple-card shield">
+            <div class="card-tag">ENGINE · 경제적 자립 방패</div>
+            <h3>사랑하는 것을 지키는 조용한 엔진</h3>
+            <ul>
+              <li>생애최초 청약 자격 유지 (무주택 전략)</li>
+              <li>본업(금융·AI UXR) 레버리지 + 자동 복리 시스템</li>
+              <li>얼굴 노출·영업 0%의 비대면 자산 축적</li>
+            </ul>
+          </div>
+          <div class="decouple-divider">
+            <span class="divider-badge">완전 분리<br /><small>Decoupling</small></span>
+          </div>
+          <div class="decouple-card gift">
+            <div class="card-tag">ESSENCE · 생추어리 &amp; 선물</div>
+            <h3>단 1원도 팔지 않는 순수한 사랑</h3>
+            <ul>
+              <li>100% 고양이 무독성(Cat-Safe) 숲 정원 &amp; 길고양이 천국</li>
+              <li>그림·생태 기록·오픈소스 100% 카피레프트 공개</li>
+              <li>사후에도 개발되지 않는 영구 보전 생명의 커먼즈</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 20-YEAR TIMELINE + SVG GROWTH -->
+    <section id="timeline" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">01 · HORIZON MAP</p>
+          <h2>1년 → 10년 → 20년 숲의 성장</h2>
+          <p class="section-desc">단계별 시점을 눌러 2027년의 작은 묘목이 2046년 영구 생명의 커먼즈로 자라는 과정을 확인하세요.</p>
+        </div>
+
+        <div class="phase-tabs" role="tablist">
+          <button class="phase-tab active" data-phase="1" role="tab">
+            <span class="phase-year">2027 — 2031</span>
+            <strong>Phase 1 · 씨앗과 방패</strong>
+          </button>
+          <button class="phase-tab" data-phase="2" role="tab">
+            <span class="phase-year">2036 (10년 후)</span>
+            <strong>Phase 2 · 생추어리 완성</strong>
+          </button>
+          <button class="phase-tab" data-phase="3" role="tab">
+            <span class="phase-year">2046 (20년 후)</span>
+            <strong>Phase 3 · 영구 커먼즈</strong>
+          </button>
+        </div>
+
+        <div class="timeline-stage">
+          <div class="forest-canvas-wrap">
+            <svg id="forestSvg" viewBox="0 0 800 320" xmlns="http://www.w3.org/2000/svg" aria-label="20년 숲 성장 시각화">
+              <defs>
+                <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#e8efe6" />
+                  <stop offset="100%" stop-color="#f7f5ef" />
+                </linearGradient>
+                <linearGradient id="hillGrad1" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#c9d7c5" />
+                  <stop offset="100%" stop-color="#aebfa9" />
+                </linearGradient>
+                <linearGradient id="hillGrad2" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#90a88b" />
+                  <stop offset="100%" stop-color="#6c8567" />
+                </linearGradient>
+              </defs>
+              <!-- Sky & Sun -->
+              <rect width="800" height="320" fill="url(#skyGrad)" rx="16" />
+              <circle id="svgSun" cx="680" cy="70" r="32" fill="#f3dfb6" opacity="0.9" />
+              <!-- Mountain silhouettes -->
+              <path d="M0 230 Q140 120 300 200 T620 175 T800 210 L800 320 L0 320 Z" fill="url(#hillGrad1)" />
+              <path d="M0 265 Q200 215 410 250 T800 245 L800 320 L0 320 Z" fill="url(#hillGrad2)" />
+              <!-- Ground -->
+              <rect y="268" width="800" height="52" fill="#546b50" />
+              <!-- Dynamic Elements Group -->
+              <g id="svgDynamic"></g>
+            </svg>
+            <div class="canvas-caption" id="canvasCaption">2027년: 서울·초근교 산자락 소형 농지에 첫 묘목과 개박하를 심고, 무주택 자립 방패를 쌓는 시기</div>
+          </div>
+
+          <div class="phase-detail" id="phaseDetail"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAT-SAFE 3-LAYER FOOD FOREST -->
+    <section id="forest" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">02 · CAT-SAFE FOOD FOREST</p>
+          <h2>100% 고양이 무독성 · 저관리 3층 숲 정원</h2>
+          <p class="section-desc">고양이에게 독성이 있는 식물은 아예 심지 않습니다. 월 1~2회 방문으로도 자생하며 영농 의무를 충족하는 다층 식재 설계입니다.</p>
+        </div>
+
+        <div class="layer-filters">
+          <button class="filter-btn active" data-layer="all">전체 보기</button>
+          <button class="filter-btn" data-layer="canopy">🌳 교목층 (숲의 뼈대)</button>
+          <button class="filter-btn" data-layer="shrub">🫐 관목층 (3~5년 수확)</button>
+          <button class="filter-btn" data-layer="ground">🌿 바닥층 (잡초억제·캣닙)</button>
+        </div>
+
+        <div class="plant-grid" id="plantGrid"></div>
+
+        <div class="toxic-banner">
+          <div class="toxic-title">🚫 절대 식재 금지 리스트 (Cat-Toxic Red List)</div>
+          <p>
+            <strong>철쭉 · 진달래 · 주목 · 백합류 · 은방울꽃 · 수선화 · 튤립</strong>은 고양이에게 치명적 독성이 있으므로 생추어리에 절대 반입하지 않습니다.
+            <strong>매실·복숭아·살구·체리(핵과류)</strong> 역시 씨앗과 잎에 시안화합물 독성이 있어 배제합니다.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- LAND & SHELTER -->
+    <section id="land" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">03 · LOCATION &amp; SHELTER BLUEPRINT</p>
+          <h2>무주택 유지 · 산자락 입지 &amp; 농막 전략</h2>
+          <p class="section-desc">집을 짓지 않고(건축 ❌) 생애최초 청약 자격을 100% 보존하면서, 1년 차 묘목 → 2년 차 쉼터 순서로 안전하게 진입합니다.</p>
+        </div>
+
+        <div class="two-col">
+          <div class="info-panel">
+            <h3>📍 대중교통 산자락 탐색 권역</h3>
+            <div class="zone-block">
+              <div class="zone-badge primary">1순위 · 서울 내 산자락 (30~299평 / 2억 이하)</div>
+              <ul>
+                <li><strong>강북 우이·수유</strong> — 북한산 / 우이신설선 (작업실 감성 최적)</li>
+                <li><strong>도봉 도봉동·방학동</strong> — 도봉산 / 1·7호선 (무수골 등 텃밭·숲 분위기)</li>
+                <li><strong>노원 상계·중계·공릉 외곽</strong> — 수락산·불암산 / 4·7호선</li>
+                <li><strong>은평 진관·불광 · 성북 정릉 외곽</strong> — 북한산 / 3호선·우이신설선</li>
+              </ul>
+              <p class="note-small">※ 서울 산자락 농지 상당수는 그린벨트이므로 ‘식물 재배 전용’ vs ‘농막 가능’ 여부를 토지이음(eum.go.kr)에서 구분 확인</p>
+            </div>
+            <div class="zone-block">
+              <div class="zone-badge secondary">2순위 · 서울 경계 초근교 비교군 (100~299평 / 쉼터 가능)</div>
+              <ul>
+                <li><strong>고양 덕양구 외곽</strong> (효자동·원당·관산) · <strong>양주</strong> (장흥·송추)</li>
+                <li><strong>남양주</strong> (별내·진접·덕소·팔당) · <strong>양평</strong> (경의중앙선 양수·국수)</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="info-panel">
+            <h3>🏡 일반 농막 vs 농촌체류형 쉼터 (2년 차 설치)</h3>
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th>항목</th>
+                  <th>일반 농막</th>
+                  <th>농촌체류형 쉼터</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>최대 면적</td>
+                  <td>20㎡ (약 6평)</td>
+                  <td><strong>33㎡ (약 10평)</strong></td>
+                </tr>
+                <tr>
+                  <td>숙박·취사</td>
+                  <td>일시 휴식만</td>
+                  <td><strong>합법적 1박2일 숙박</strong></td>
+                </tr>
+                <tr>
+                  <td>주택 수 포함</td>
+                  <td>미포함 (무주택)</td>
+                  <td><strong>미포함 (무주택)</strong></td>
+                </tr>
+                <tr>
+                  <td>예상 비용</td>
+                  <td>2,500~4,000만 원</td>
+                  <td>4,000~6,500만 원</td>
+                </tr>
+              </tbody>
+            </table>
+            <div class="spec-pills">
+              <span>✓ 단열 경량목구조/모듈러</span>
+              <span>✓ 남향 큰 창(그림 작업실)</span>
+              <span>✓ 동파방지 부동전</span>
+              <span>✓ 태양광 + 스마트 CCTV·토양센서</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="prompt-box">
+          <div class="prompt-header">
+            <div>
+              <strong>🤖 AI 정기 토지 센싱 프롬프트 (Work paper 8 · 자동화 시스템)</strong>
+              <p>서울 1순위 + 초근교 2순위 소형 농지 매물을 매주 자동 탐색하는 프롬프트</p>
+            </div>
+            <button id="copyPromptBtn" class="btn-primary">프롬프트 복사</button>
+          </div>
+          <pre id="sensingPromptText"></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINANCIAL SHIELD SIMULATOR -->
+    <section id="simulator" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">04 · FINANCIAL SHIELD SIMULATOR</p>
+          <h2>경제적 자립 방패 시뮬레이터</h2>
+          <p class="section-desc">막연한 돈 걱정을 구체적인 숫자로 바꿉니다. 2027년 소형 토지 예산을 떼어내고도 10년·15년 뒤 자립에 도달하는지 확인하세요.</p>
+        </div>
+
+        <div class="sim-grid">
+          <div class="sim-controls">
+            <div class="control-item">
+              <div class="control-label">
+                <span>현재 투자 가능 시드머니</span>
+                <strong id="valSeed">1.0억 원</strong>
+              </div>
+              <input type="range" id="inSeed" min="0" max="50000" step="1000" value="10000" />
+            </div>
+
+            <div class="control-item">
+              <div class="control-label">
+                <span>월 저축 · 자동투자 금액</span>
+                <strong id="valMonthly">200만 원</strong>
+              </div>
+              <input type="range" id="inMonthly" min="50" max="600" step="10" value="200" />
+            </div>
+
+            <div class="control-item">
+              <div class="control-label">
+                <span>예상 연 복리 수익률</span>
+                <strong id="valRate">7.0%</strong>
+              </div>
+              <input type="range" id="inRate" min="3" max="11" step="0.5" value="7" />
+            </div>
+
+            <div class="control-item">
+              <div class="control-label">
+                <span>2027년 1단계 소형 토지 예산</span>
+                <strong id="valLand">1.0억 원</strong>
+              </div>
+              <input type="range" id="inLand" min="0" max="25000" step="1000" value="10000" />
+            </div>
+
+            <div class="control-item">
+              <div class="control-label">
+                <span>자립 후 예상 월 생활비 (고양이·가족 포함)</span>
+                <strong id="valExpense">250만 원</strong>
+              </div>
+              <input type="range" id="inExpense" min="120" max="500" step="10" value="250" />
+            </div>
+          </div>
+
+          <div class="sim-results">
+            <div class="metric-cards">
+              <div class="metric-card">
+                <span class="metric-label">4% 룰 목표 금융자산</span>
+                <strong class="metric-value" id="resTarget">7.5억 원</strong>
+                <small id="resTargetSub">월 250만 원 × 12 × 25</small>
+              </div>
+              <div class="metric-card accent">
+                <span class="metric-label">10년 후 (2036) 예상 금융자산</span>
+                <strong class="metric-value" id="res10y">—</strong>
+                <small id="res10yPct">목표 달성률 —%</small>
+              </div>
+              <div class="metric-card">
+                <span class="metric-label">15년 후 (2041) 예상 금융자산</span>
+                <strong class="metric-value" id="res15y">—</strong>
+                <small id="res15yPct">목표 달성률 —%</small>
+              </div>
+            </div>
+
+            <div class="progress-wrap">
+              <div class="progress-head">
+                <span>2036년(10년 후) 자립 방패 달성률</span>
+                <strong id="barLabel">0%</strong>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" id="progressFill"></div>
+              </div>
+              <p class="sim-advice" id="simAdvice"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORKBOOK & LETTERS -->
+    <section id="workbook" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">05 · FUTURE SELF WORKBOOK</p>
+          <h2>2027 세 가지 우선순위 &amp; 미래의 나 편지함</h2>
+          <p class="section-desc">체크 상태와 편지는 브라우저에 자동 저장되며, 원클릭으로 옵시디언 마크다운으로 복사할 수 있습니다.</p>
+        </div>
+
+        <div class="priorities-grid">
+          <div class="priority-card">
+            <span class="p-num">PRIORITY 01</span>
+            <h3>경제적 자립 방패</h3>
+            <label class="chk"><input type="checkbox" data-id="p1-1" /> 생애최초 청약 자격 유지 및 토지 최대 예산 선 긋기</label>
+            <label class="chk"><input type="checkbox" data-id="p1-2" /> 절세(연금·ISA) + 글로벌 ETF 자동적립 시스템 세팅</label>
+            <label class="chk"><input type="checkbox" data-id="p1-3" /> 본업(금융·AI UXR) 레버리지 또는 비대면 수익원 1개 테스트</label>
+          </div>
+          <div class="priority-card">
+            <span class="p-num">PRIORITY 02</span>
+            <h3>익명 카피레프트 창작</h3>
+            <label class="chk"><input type="checkbox" data-id="p2-1" /> 얼굴·실명 없는 익명 필명 / 아카이브 채널 결정</label>
+            <label class="chk"><input type="checkbox" data-id="p2-2" /> 수익화 압박 없이 그림·오픈소스 1~3개 세상에 공개</label>
+            <label class="chk"><input type="checkbox" data-id="p2-3" /> 카피레프트 라이선스(CC0 / CC-BY-SA / MIT) 적용</label>
+          </div>
+          <div class="priority-card">
+            <span class="p-num">PRIORITY 03</span>
+            <h3>생추어리 첫 씨앗 (2027)</h3>
+            <label class="chk"><input type="checkbox" data-id="p3-1" checked /> 서울 1순위·초근교 2순위 AI 토지 센싱 가동</label>
+            <label class="chk"><input type="checkbox" data-id="p3-2" /> 대중교통으로 후보지 2~3곳 가볍게 산책·임장</label>
+            <label class="chk"><input type="checkbox" data-id="p3-3" /> 예산·조건 맞는 소형 땅 매입 후 고양이 안전 묘목 식재</label>
+          </div>
+        </div>
+
+        <div class="letters-grid">
+          <div class="letter-card">
+            <div class="letter-head">
+              <h4>✉️ Work paper 1 · 2026년의 내가 2036년의 나에게</h4>
+              <span class="save-status" id="saveStatus1">자동 저장됨</span>
+            </div>
+            <textarea id="letterToFuture" rows="8" placeholder="10분 이내로 가볍게 적어보세요. 현재 나는 누구이며, 어떤 일에 전념하고 있고, 10년 뒤 어떤 모습이 되겠다고 약속하나요?"></textarea>
+          </div>
+          <div class="letter-card">
+            <div class="letter-head">
+              <h4>✉️ Work paper 2 · 2036년의 내가 지금의 나에게</h4>
+              <span class="save-status" id="saveStatus2">자동 저장됨</span>
+            </div>
+            <textarea id="letterFromFuture" rows="8" placeholder="이미 생추어리에서 고양이들과 숲을 돌보며 익명 창작자로 평화롭게 살고 있는 2036년의 내가, 지금 걱정하는 나에게 해주고 싶은 조언은?"></textarea>
+          </div>
+        </div>
+
+        <div class="export-bar">
+          <button id="exportMdBtn" class="btn-secondary">옵시디언용 마크다운(편지) 복사</button>
+          <span id="exportToast" class="toast"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>The Invisible Gardener · 2026–2046 Personal Sanctuary &amp; Copyleft Commons Blueprint</p>
+      <p class="footer-sub">Inspired by Benjamin Hardy’s <em>Be Your Future Self Now (퓨처 셀프)</em></p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
